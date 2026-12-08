@@ -1,55 +1,55 @@
 {
- "updated": "2026-12-05 04:40 UTC",
+ "updated": "2026-12-08 08:30 UTC",
  "quotes": {
   "NVDA": {
    "symbol": "NVDA.US",
-   "close": 138.81,
-   "date": "2026-12-04"
+   "close": 130.87,
+   "date": "2026-12-07"
   },
   "MSFT": {
    "symbol": "MSFT.US",
-   "close": 450.0,
-   "date": "2026-12-04"
+   "close": 458.57,
+   "date": "2026-12-07"
   },
   "LLY": {
    "symbol": "LLY.US",
-   "close": 1424.07,
-   "date": "2026-12-04"
+   "close": 1428.54,
+   "date": "2026-12-07"
   },
   "ASML": {
    "symbol": "ASML.AS",
-   "close": 1235.0,
-   "date": "2026-12-04"
+   "close": 1222.6,
+   "date": "2026-12-07"
   },
   "SU": {
    "symbol": "SU.PA",
-   "close": 231.3,
-   "date": "2026-12-04"
+   "close": 228.05,
+   "date": "2026-12-07"
   },
   "RHM": {
    "symbol": "RHM.XETRA",
-   "close": 800.2,
-   "date": "2026-12-04"
+   "close": 778.1,
+   "date": "2026-12-07"
   },
   "IBE": {
    "symbol": "IBE.MC",
-   "close": 23.82,
-   "date": "2026-12-04"
+   "close": 23.94,
+   "date": "2026-12-07"
   },
   "CCJ": {
    "symbol": "CCJ.US",
-   "close": 66.05,
-   "date": "2026-12-04"
+   "close": 65.03,
+   "date": "2026-12-07"
   },
   "JPM": {
    "symbol": "JPM.US",
-   "close": 317.85,
-   "date": "2026-12-04"
+   "close": 314.78,
+   "date": "2026-12-07"
   },
   "FCX": {
    "symbol": "FCX.US",
-   "close": 54.06,
-   "date": "2026-12-04"
+   "close": 52.54,
+   "date": "2026-12-07"
   }
  },
  "errors": []
